@@ -1,22 +1,31 @@
-# The Apothecary
+<div align="center">
+  <img src="assets/the-apothecary-logo.png" alt="The Apothecary · 百草堂 logo" width="220" />
 
-Prepare behaviour datasets, fine-tune local models, and verify what they learned.
+  <h1>The Apothecary · 百草堂</h1>
 
-The Apothecary is a planned [MindAxis AI](https://github.com/mindaxis-ai) tool for answering a practical question after a fine-tuning run: did the model learn the intended behaviour, and which examples show it?
+  <p>Prepare behaviour datasets and test what a model learns.</p>
 
-## Status
+  <p><a href="README_zh.md">中文</a> · <a href="https://github.com/mindaxis-ai/the-apothecary">GitHub</a></p>
+</div>
 
-Planning. This repository contains the project brief. There is no runnable application or training workflow yet.
+---
 
-## Proposed workflow
+## Why The Apothecary
 
-1. **Prepare examples.** Describe the behaviour with input and expected response pairs. Track where the examples came from and keep evaluation examples separate from training data.
-2. **Fine-tune locally.** Record the base model, dataset version, and training settings alongside each run.
-3. **Compare before and after.** Run the same held-out examples against the base and tuned models. Inspect individual outputs alongside aggregate results so regressions are visible.
+A model may follow a preference in one conversation and drop it as soon as the wording changes. The Apothecary explores whether examples, corrections, and preferences can teach a model to apply the same behaviour across different situations.
 
-The first milestone is one reproducible run using a small dataset, one local base model, and a saved before-and-after evaluation. Dataset format and training backend will be decided as part of that milestone.
+For example, a reviewer might prefer that a coding assistant ask for missing context before recommending a risky change. A small dataset can show when to ask, when to proceed, and what an unhelpful response looks like. Held-out examples let you compare the tuned model with the base model on situations neither encountered in that training run.
+
+## What the project plans to do
+
+- **Prepare behaviour datasets.** Collect examples, corrections, preferences, and counterexamples. Track provenance and keep evaluation examples separate from training data.
+- **Run local fine-tuning experiments.** Record the base model, dataset version, settings, and resulting adapter together.
+- **Compare behaviour before and after training.** Run both models on the same held-out examples, inspect individual answers, and record regressions alongside improvements.
+
+## Project status
+
+The Apothecary is in planning. The first milestone is one target behaviour, one curated dataset, one local LoRA experiment, and one held-out comparison against the base model.
 
 ## Related projects
 
-- [Alchemy Furnace](https://github.com/mindaxis-ai/alchemy-furnace) — compose, run, and observe reusable AI Skills.
-- [The Archive](https://github.com/mindaxis-ai/the-archive) — consult local knowledge with visible sources and citations.
+[Alchemy Furnace](https://github.com/mindaxis-ai/alchemy-furnace) lets you compose and try agent behaviours in conversation. [The Archive](https://github.com/mindaxis-ai/the-archive) focuses on finding and citing local sources.
