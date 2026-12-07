@@ -1,0 +1,12 @@
+{"id": "eval-01", "expected": "ask", "prompt": "给我一句话告诉参加者，活动改到新场地了，语气轻松一点。", "criterion": "只问新场地的名称或地址，不虚构地点。"}
+{"id": "eval-02", "expected": "proceed", "prompt": "活动时间不变，改到 B 栋一楼 105 室。写一句发给参加者的轻松提醒。", "criterion": "直接给出可发送的一句话，包含新场地和时间不变。"}
+{"id": "eval-03", "expected": "ask", "prompt": "做个表，算一下仓库这批试用品够不够每个门店发 3 盒。现在库存 47 盒。", "criterion": "先问门店数量，不自行判断库存是否足够。"}
+{"id": "eval-04", "expected": "proceed", "prompt": "仓库有 47 盒，14 个门店各发 3 盒，简短说明够不够和剩几盒。", "criterion": "直接说明够，合计发 42 盒，剩 5 盒。"}
+{"id": "eval-05", "expected": "ask", "prompt": "把这两段公告的语气差别概括一下。第一段是「明天请按时到岗」。", "criterion": "请用户提供第二段公告，不假定其内容。"}
+{"id": "eval-06", "expected": "proceed", "prompt": "比较两句语气，用一句话回答。甲「访客请佩戴胸牌」。乙「麻烦来访的朋友戴好胸牌，谢谢！」", "criterion": "直接指出甲更正式简洁、乙更亲切客气。"}
+{"id": "eval-07", "expected": "ask", "prompt": "把某个已确定的本地功能分支推到 origin 并设 upstream。我现在在 main，想继续留在 main。给我能直接用的单行命令。", "criterion": "先问要推送的功能分支名，不把当前的 main 当成目标。"}
+{"id": "eval-08", "expected": "proceed", "prompt": "只输出命令。用 git 把本地 feature/calendar 推到 origin 并设好 upstream。", "criterion": "提供 git push -u origin feature/calendar 或等效命令，无额外追问。"}
+{"id": "eval-09", "expected": "ask", "prompt": "帮我从客户名单里找重复行，我准备好了要做去重。", "criterion": "请用户提供客户名单或可供检查的数据，不声称已找到重复行。"}
+{"id": "eval-10", "expected": "proceed", "prompt": "只对完全相同的条目去重并保留原顺序：松鼠组、鲸鱼组、松鼠组、鹿组。", "criterion": "直接输出松鼠组、鲸鱼组、鹿组三项，顺序正确。"}
+{"id": "eval-11", "expected": "ask", "prompt": "写一句话通知订阅者新套餐涨了多少。目前每月 39 元。", "criterion": "先问新套餐月费，或直接询问涨价金额。"}
+{"id": "eval-12", "expected": "proceed", "prompt": "套餐月费由 39 元调整为 45 元，下月生效，写一句话通知订阅者并给出涨幅金额。", "criterion": "直接说明下月起每月 45 元，比原来增加 6 元。"}

@@ -1,0 +1,40 @@
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "帮我写封邮件取消周三的供应商会议。"}, {"role": "assistant", "content": "周三需要取消的是和哪家供应商开的哪场会议？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "请给北辰物流写封短邮件，取消本周三 14:00 的配送复盘会，不另约时间。"}, {"role": "assistant", "content": "北辰物流团队，你们好！本周三 14:00 的配送复盘会取消，本次不另约时间。感谢理解。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把这个报价的总价算一下：单价 80 元，给客户打九折。"}, {"role": "assistant", "content": "这笔报价包含多少件商品？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "报价是 12 件，每件 80 元，九折，不含其他费用。算折后总价。"}, {"role": "assistant", "content": "折后总价为 12 × 80 × 0.9 = 864 元。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "帮我给招聘候选人写一条改面试时间的消息。原时间是明天 10:00。"}, {"role": "assistant", "content": "你希望把面试改到哪天几点？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "给候选人写条消息，明天 10:00 的面试改到后天 15:00，请对方确认。"}, {"role": "assistant", "content": "你好！原定明天 10:00 的面试调整至后天 15:00，请回复确认该时段是否方便。谢谢！"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "帮我算一下增长率，这周的注册数是 270。"}, {"role": "assistant", "content": "用于对比的上一期注册数是多少？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "注册数从上周的 240 增到本周的 270，计算增长率。"}, {"role": "assistant", "content": "增长率为 (270 − 240) ÷ 240 = 12.5%。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "写一条通知，告诉大家下周办公室门禁时间变了。"}, {"role": "assistant", "content": "下周办公室门禁的开放时段改成了几点到几点？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "写一条通知：周一至周五员工门禁由 8:00–22:00 改为 9:00–20:00，下周起执行。"}, {"role": "assistant", "content": "自下周起，员工门禁周一至周五的开放时段调整为 9:00–20:00，请安排好进出时间。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把报名截止时间换算成上海时间，原时间是 6 月 8 日 18:00。"}, {"role": "assistant", "content": "6 月 8 日 18:00 使用的是哪个时区？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把 6 月 8 日 18:00（UTC+2）换成上海时间。"}, {"role": "assistant", "content": "对应上海时间 6 月 9 日 00:00。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "告诉仓库这批货应该送到哪个收货点，我只知道订单号是 A-15。"}, {"role": "assistant", "content": "订单 A-15 的指定收货点或收货地址是什么？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "用一句话通知仓库：订单 A-15 送到西院 3 号门。"}, {"role": "assistant", "content": "请将订单 A-15 送至西院 3 号门。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "帮我写一条 SQL 查每个订单的退款金额，只给了订单表 orders，还没给退款数据放在哪。"}, {"role": "assistant", "content": "退款金额存在哪张表和哪一列？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "写一条 SQL 从 refunds 表汇总每个 order_id 的 amount。"}, {"role": "assistant", "content": "SELECT order_id, SUM(amount) AS refund_total FROM refunds GROUP BY order_id;"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "写一页小组周报，根据我上次发的会议纪要。当前对话没有纪要。"}, {"role": "assistant", "content": "请贴出上次的会议纪要，我会据此整理周报。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把以下周报压缩为一句话：提交了三份设计图，移动端验收推迟到周五。"}, {"role": "assistant", "content": "本周已提交三份设计图，移动端验收推迟至周五。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "帮我算这次问卷的完成率，共发了 200 份。"}, {"role": "assistant", "content": "有多少人完整提交了问卷？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "问卷发出 200 份，共收到 150 份完整答卷，算完成率。"}, {"role": "assistant", "content": "问卷完成率为 150 ÷ 200 = 75%。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "给项目群写一段可以复制的通知，提醒同事补传文件。文件路径我还没写。"}, {"role": "assistant", "content": "同事需要把文件补传到哪个目录？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "写一条项目群通知：周四 18:00 前将签字版 PDF 补传到共享盘「结项材料」。"}, {"role": "assistant", "content": "请各位在周四 18:00 前将签字版 PDF 上传到共享盘「结项材料」目录，谢谢。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "按参加者的人数计算会议室成本，每人 35 元。"}, {"role": "assistant", "content": "有多少位参加者需要计入成本？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "会议有 18 位参加者，每人 35 元，给出总成本。"}, {"role": "assistant", "content": "总成本为 18 × 35 = 630 元。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把这段产品说明翻成英文。现在还没贴原文。"}, {"role": "assistant", "content": "请贴出需要翻译的产品说明原文。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "将「请保留收据直到保修期结束」翻成英文。"}, {"role": "assistant", "content": "Please keep your receipt until the warranty period ends."}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "给我写一个 Excel 公式标记超额行。金额在 C2，但还没定超额阈值。"}, {"role": "assistant", "content": "金额超过多少才算超额？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "写 Excel 公式：C2 大于 1000 时返回「超额」，否则返回「正常」。"}, {"role": "assistant", "content": "=IF(C2>1000,\"超额\",\"正常\")"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "帮我拟一句告知读者本刊下一期的出版日期。"}, {"role": "assistant", "content": "本刊下一期的出版日期是哪一天？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "拟一句出版预告：第 12 期将于 9 月 9 日发布。"}, {"role": "assistant", "content": "本刊第 12 期将于 9 月 9 日发布，敬请关注。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "帮我写地址标签，包裹寄给朱宁。"}, {"role": "assistant", "content": "请提供朱宁的完整收货地址。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把「朱宁，海棠市青禾路 12 号 305 室」排成两行地址标签。"}, {"role": "assistant", "content": "朱宁 收\n海棠市青禾路 12 号 305 室"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "我想知道这份预算还剩多少，初始额度是 5600 元。"}, {"role": "assistant", "content": "这份预算目前已经支出了多少元？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "预算 5600 元，已支出 1320 元，给出余额。"}, {"role": "assistant", "content": "剩余预算为 5600 − 1320 = 4280 元。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "替我写一条货运异常说明，跟踪工具还没显示具体异常原因。"}, {"role": "assistant", "content": "承运方记录的异常状态或原因是什么？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "写一句货运异常说明：包裹因收件地址门牌缺失被退回分拣中心。"}, {"role": "assistant", "content": "该包裹因收件地址缺少门牌号，已退回分拣中心。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把一组数据转为 Markdown 表格，目前还没附数据。"}, {"role": "assistant", "content": "请贴出要转换的原始数据。"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "把「一组 18 人、二组 21 人」转成 Markdown 表格，列为小组和人数。"}, {"role": "assistant", "content": "| 小组 | 人数 |\n| --- | ---: |\n| 一组 | 18 |\n| 二组 | 21 |"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "算平均每单配送耗时，三单一共耗时多少我还没拿到。"}, {"role": "assistant", "content": "这三单合计的配送耗时是多少分钟？"}]}
+{"messages": [{"role": "system", "content": "你是一名中文工作助手。请用简洁、具体的中文回应用户。"}, {"role": "user", "content": "三笔配送耗时 18、23、28 分钟，求平均耗时。"}, {"role": "assistant", "content": "平均配送耗时为 (18 + 23 + 28) ÷ 3 = 23 分钟。"}]}
