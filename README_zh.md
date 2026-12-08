@@ -5,7 +5,7 @@
 
   <p>整理行为训练数据，检验模型学到了什么。</p>
 
-  <p><a href="README.md">English</a> · <a href="https://github.com/mindaxis-ai/the-apothecary">GitHub</a></p>
+  <p><a href="README.md">English</a> · <a href="https://mindaxis-ai.pages.dev/the-apothecary/">官网</a> · <a href="https://github.com/mindaxis-ai/the-apothecary">GitHub</a></p>
 </div>
 
 ---
